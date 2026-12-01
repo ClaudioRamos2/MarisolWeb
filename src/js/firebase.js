@@ -12,12 +12,12 @@ import {
 } from "firebase/firestore";
 
 const app = initializeApp({
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: "AIzaSyDsKlGUEbghrrWwnAZINDQve46LSq9efCo",
+  authDomain: "marisolweb.firebaseapp.com",
+  projectId: "marisolweb",
+  storageBucket: "marisolweb.firebasestorage.app",
+  messagingSenderId: "594761018112",
+  appId: "1:594761018112:web:68fa50b3f15717aa7521e5",
 });
 
 const db = getFirestore(app);
