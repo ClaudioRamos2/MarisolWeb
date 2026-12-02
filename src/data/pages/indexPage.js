@@ -1,7 +1,7 @@
 const indexPageData = {
     hero: {
-        titulo: "Todo para tus tareas, tu oficina y tus proyectos",
-        subtitulo: "En Papelería Marisol encuentras útiles escolares, copias, impresiones, laminado y maquetas personalizadas en un solo lugar.",
+        titulo: "Todo lo que necesitas, sin salir de casa",
+        subtitulo: "Papelería, cosméticos, golosinas, medicamentos, ropa y accesorios tecnológicos, además de servicios secretariales y elaboración de currículos. Consulta nuestros productos y haz tu pedido desde aquí.",
         imagen: "logoapp.png",
         imagen_alt: "Logo de Papelería Marisol",
         boton_txt: "Hacer pedido",
@@ -10,60 +10,60 @@ const indexPageData = {
         boton2_uri: "productos.html"
     },
     destacados_titulo: "¿Qué ofrecemos?",
-    destacados_subtitulo: "Servicios y productos pensados para estudiantes, docentes y oficinas.",
+    destacados_subtitulo: "Una gran variedad de productos y servicios en un solo lugar.",
     destacados: [
         {
             "icono": "✏️",
-            "titulo": "Útiles escolares",
-            "descripcion": "Lápices, cuadernos, colores y todo lo necesario para el año escolar."
+            "titulo": "Papelería y útiles",
+            "descripcion": "Artículos de papelería para la escuela, la oficina y el hogar."
+        },
+        {
+            "icono": "💄",
+            "titulo": "Cosméticos y golosinas",
+            "descripcion": "Cosméticos, golosinas y variedades para toda ocasión."
+        },
+        {
+            "icono": "🔌",
+            "titulo": "Accesorios tecnológicos",
+            "descripcion": "Accesorios tecnológicos para tu celular y tu computadora."
         },
         {
             "icono": "🖨️",
-            "titulo": "Copias e impresiones",
-            "descripcion": "Impresiones y trabajos de secretaría rápidos y a buen precio."
-        },
-        {
-            "icono": "📐",
-            "titulo": "Maquetas personalizadas",
-            "descripcion": "Maquetas escolares hechas a la medida de cada proyecto."
-        },
-        {
-            "icono": "📚",
-            "titulo": "Encuadernado y laminado",
-            "descripcion": "Protege y presenta tus documentos con acabado profesional."
+            "titulo": "Servicios secretariales",
+            "descripcion": "Trabajos de secretaría y elaboración de currículos."
         }
     ],
-    pricing_titulo: "Nuestros paquetes",
-    pricing_subtitulo: "Elige el paquete que mejor se ajuste a lo que necesitas.",
+    pricing_titulo: "Servicios y productos destacados",
+    pricing_subtitulo: "Pregúntanos por lo que necesitas y confirma la disponibilidad antes de venir.",
     pricingCards: [
         {
             "card_img": "/producto_01.svg",
-            "card_img_alt": "Útiles del paquete escolar básico",
-            "card_title": "Paquete Escolar Básico",
-            "card_description": "Lápices, bolígrafos, borrador y sacapuntas para empezar las clases.",
-            "card_price": "L250.00",
-            "card_cta_uri": "pedidos.html",
-            "card_cta_txt": "Pedir paquete",
+            "card_img_alt": "Útiles de papelería",
+            "card_title": "Papelería y útiles",
+            "card_description": "Consulta nuestro catálogo y revisa si el producto que buscas está disponible.",
+            "card_price": "Ver catálogo",
+            "card_cta_uri": "productos.html",
+            "card_cta_txt": "Ver productos",
             "card_class": ""
         },
         {
             "card_img": "/producto_02.svg",
-            "card_img_alt": "Útiles del paquete escolar completo",
-            "card_title": "Paquete Escolar Completo",
-            "card_description": "Todo lo del paquete básico más cuadernos, colores, regla y pegamento.",
-            "card_price": "L550.00",
+            "card_img_alt": "Documentos de secretaría y currículos",
+            "card_title": "Currículos y secretaría",
+            "card_description": "Elaboramos tu currículo y realizamos trabajos de secretaría para estudiantes y oficinas.",
+            "card_price": "Solicita el servicio",
             "card_cta_uri": "pedidos.html",
-            "card_cta_txt": "Pedir paquete",
+            "card_cta_txt": "Solicitar servicio",
             "card_class": "suggested"
         },
         {
             "card_img": "/producto_03.svg",
-            "card_img_alt": "Artículos del paquete de oficina",
-            "card_title": "Paquete Oficina",
-            "card_description": "Resmas, folders, grapas y marcadores para el trabajo diario.",
-            "card_price": "L800.00",
+            "card_img_alt": "Pedido de productos",
+            "card_title": "Haz tu pedido",
+            "card_description": "Pide tus productos desde la página y nosotros te confirmamos la disponibilidad.",
+            "card_price": "Sin salir de casa",
             "card_cta_uri": "pedidos.html",
-            "card_cta_txt": "Pedir paquete",
+            "card_cta_txt": "Hacer pedido",
             "card_class": ""
         }
     ]
