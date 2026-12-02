@@ -35,7 +35,7 @@ const indexPageData = {
     ],
     pricing_titulo: "Servicios y productos destacados",
     pricing_subtitulo: "Pregúntanos por lo que necesitas y confirma la disponibilidad antes de venir.",
-    pricingCards: [
+        pricingCards: [
         {
             "card_img": "/producto_01.svg",
             "card_img_alt": "Útiles de papelería",
@@ -48,22 +48,22 @@ const indexPageData = {
         },
         {
             "card_img": "/producto_02.svg",
-            "card_img_alt": "Documentos de secretaría y currículos",
-            "card_title": "Currículos y secretaría",
-            "card_description": "Elaboramos tu currículo y realizamos trabajos de secretaría para estudiantes y oficinas.",
-            "card_price": "Solicita el servicio",
-            "card_cta_uri": "pedidos.html",
-            "card_cta_txt": "Solicitar servicio",
-            "card_class": "suggested"
-        },
-        {
-            "card_img": "/producto_03.svg",
             "card_img_alt": "Pedido de productos",
             "card_title": "Haz tu pedido",
             "card_description": "Pide tus productos desde la página y nosotros te confirmamos la disponibilidad.",
             "card_price": "Sin salir de casa",
             "card_cta_uri": "pedidos.html",
             "card_cta_txt": "Hacer pedido",
+            "card_class": "suggested"
+        },
+        {
+            "card_img": "/producto_03.svg",
+            "card_img_alt": "Documentos de secretaría y currículos",
+            "card_title": "Currículos y secretaría",
+            "card_description": "Elaboramos tu currículo y realizamos trabajos de secretaría para estudiantes y oficinas.",
+            "card_price": "Conoce los servicios",
+            "card_cta_uri": "servicios.html",
+            "card_cta_txt": "Ver servicios",
             "card_class": ""
         }
     ]
