@@ -1,5 +1,6 @@
 import pedidosPageData from './pages/pedidosPage.js';
 import productosPageData from './pages/productosPage.js';
+import globalData from './global.js';
 
 export const getData = (page) => {
     let contextData = {};
@@ -9,7 +10,7 @@ export const getData = (page) => {
             break;
         case '/productos.html':
             contextData = { ...productosPageData };
-            break;
+            break;s
         default:
             contextData = { ...contextData };
     }
@@ -17,5 +18,5 @@ export const getData = (page) => {
 };
 
 function getAllPageContext() {
-    return {};
+    return { ...globalData};
 }
