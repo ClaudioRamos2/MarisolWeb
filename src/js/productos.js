@@ -25,12 +25,16 @@ document.addEventListener("click", (evento) => {
         precio: leerPrecio(tarjeta.dataset.precio),
     });
 
-    const textoOriginal = boton.textContent;
+    if (!boton.classList.contains("is-added")) {
+        boton.dataset.textoOriginal = boton.textContent;
+    }
+
     boton.textContent = "¡Agregado!";
     boton.classList.add("is-added");
 
-    setTimeout(() => {
-        boton.textContent = textoOriginal;
+    clearTimeout(boton.temporizador);
+    boton.temporizador = setTimeout(() => {
+        boton.textContent = boton.dataset.textoOriginal;
         boton.classList.remove("is-added");
     }, 1200);
 });
