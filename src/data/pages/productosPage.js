@@ -1,4 +1,9 @@
 const productosPageData = {
+    "pagina_titulo": "Productos",
+    "titulo": "Nuestros productos",
+    "subtitulo": "Útiles escolares y de oficina al mejor precio. Agrega lo que necesites a tu pedido.",
+    "pedido_cta_txt": "Ir a mi pedido",
+    "pedido_cta_uri": "pedidos.html",
     productCards: [
         {
             "card_img": "/producto_01.svg",
