@@ -180,3 +180,40 @@
         }
     }
 }
+
+@media (max-width: @media_breakpoints[desktop]) {
+    .productos__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: @media_breakpoints[tablet]) {
+    .productos {
+        padding: 30px 0 50px;
+
+        &__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        &__cta {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        &__cta-btn {
+            width: 100%;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: @media_breakpoints[phone]) {
+    .productos__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card__body {
+        padding: 1rem;
+    }
+}
