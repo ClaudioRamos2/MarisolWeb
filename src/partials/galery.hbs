@@ -1,0 +1,43 @@
+<section id="galeria" class="galeria">
+    <div class="container">
+        <div class="galeria__encabezado">
+            <h2 class="section-title">{{galeria.titulo}}</h2>
+            <p class="section-subtitle">{{galeria.subtitulo}}</p>
+        </div>
+
+        <div class="galeria__grid">
+            {{#each galeria.fotos}}
+            <div class="galeria-item" onclick="abrirFoto('{{imagen}}', '{{titulo}}')">
+                <img src="{{imagen}}" alt="{{titulo}}" class="galeria-item__img">
+                <div class="galeria-item__overlay">
+                    <span class="galeria-item__tag">{{categoria}}</span>
+                    <p class="galeria-item__title">{{titulo}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<dialog id="visor-galeria" class="galeria-modal" onclick="cerrarFoto(event)">
+    <div class="galeria-modal__contenido">
+        <button type="button" class="galeria-modal__cerrar"
+            onclick="document.getElementById('visor-galeria').close()">✕</button>
+        <img id="visor-img" src="" alt="" class="galeria-modal__img">
+        <p id="visor-titulo" class="galeria-modal__titulo"></p>
+    </div>
+</dialog>
+
+<script>
+    function abrirFoto(src, titulo) {
+        const modal = document.getElementById('visor-galeria');
+        document.getElementById('visor-img').src = src;
+        document.getElementById('visor-titulo').textContent = titulo;
+        modal.showModal();
+    }
+    function cerrarFoto(e) {
+        if (e.target.id === 'visor-galeria') {
+            e.target.close();
+        }
+    }
+</script>
