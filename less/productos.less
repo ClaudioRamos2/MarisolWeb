@@ -37,3 +37,22 @@
     box-shadow: @shadow;
     transition: transform 0.2s, box-shadow 0.2s;
 }
+
+.product-card {
+    &__media {
+        background: @text-light;
+        border-bottom: 1px solid @accent-color;
+        aspect-ratio: 1 / 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+    }
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+    }
+}
