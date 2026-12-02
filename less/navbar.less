@@ -74,6 +74,48 @@
         }
     }
 
+    &-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 0 10px;
+        border: 1px solid darken(@accent-color, 10%);
+        border-radius: 8px;
+        background: @text-light;
+        cursor: pointer;
+
+        &:focus-visible {
+            outline: 3px solid @primary-color;
+            outline-offset: 2px;
+        }
+
+        &__bar {
+            display: block;
+            height: 2px;
+            width: 100%;
+            background: @secondary-color;
+            border-radius: 2px;
+            transition: transform 0.25s, opacity 0.25s;
+        }
+
+        &[aria-expanded="true"] {
+            .navbar-toggle__bar:nth-child(1) {
+                transform: translateY(7px) rotate(45deg);
+            }
+
+            .navbar-toggle__bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .navbar-toggle__bar:nth-child(3) {
+                transform: translateY(-7px) rotate(-45deg);
+            }
+        }
+    }
+
     @media (max-width: @media_breakpoints[desktop]) {
         &-menu {
             gap: 1.2rem;
@@ -87,15 +129,50 @@
             gap: 0.8rem;
         }
 
-        &-nav {
+        &-brand {
+            order: 1;
+            margin-right: auto;
+        }
+
+        .btn-pedido {
+            order: 2;
+        }
+
+        &-toggle {
+            display: flex;
             order: 3;
+        }
+
+        &-nav {
+            display: none;
+            order: 4;
             width: 100%;
+
+            &.is-open {
+                display: block;
+            }
         }
 
         &-menu {
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 0.6rem 1.2rem;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0;
+            font-size: 1rem;
+            border-top: 1px solid @accent-color;
+
+            li + li {
+                border-top: 1px solid fade(@accent-color, 60%);
+            }
+
+            a {
+                display: block;
+                padding: 0.9rem 0.5rem;
+                border-bottom: none;
+
+                &:hover {
+                    background: fade(@accent-color, 40%);
+                }
+            }
         }
     }
 
@@ -104,8 +181,12 @@
             font-size: 1.2rem;
         }
 
+        &-brand .logo-img {
+            height: 36px;
+        }
+
         .btn-pedido {
-            padding: 8px 16px;
+            padding: 8px 14px;
             font-size: 0.85rem;
         }
     }

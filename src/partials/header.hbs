@@ -5,7 +5,7 @@
             <span class="logo">{{navbar.logo}}</span>
         </a>
 
-        <nav class="navbar-nav">
+        <nav class="navbar-nav" id="navbar-nav">
             <ul class="navbar-menu">
                 {{#each navbar.menu}}
                 <li><a href="{{enlace}}">{{nombre}}</a></li>
@@ -14,5 +14,11 @@
         </nav>
 
         <a href="{{navbar.boton_uri}}" class="btn btn-pedido">{{navbar.boton_txt}}</a>
+
+        <button type="button" class="navbar-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbar-nav">
+            <span class="navbar-toggle__bar"></span>
+            <span class="navbar-toggle__bar"></span>
+            <span class="navbar-toggle__bar"></span>
+        </button>
     </div>
 </header>
