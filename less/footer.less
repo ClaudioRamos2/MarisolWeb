@@ -1,0 +1,95 @@
+.footer {
+    background: @bg-dark;
+    color: @text-light;
+    padding: 3.5rem 0 0;
+
+    &-container {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 2.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    &-title {
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+        color: @primary-color;
+    }
+
+    &-description {
+        font-size: 0.95rem;
+        color: fade(@text-light, 80%);
+    }
+
+    &-heading {
+        font-size: 1.15rem;
+        margin-bottom: 1rem;
+        color: @accent-color;
+    }
+
+    &-list {
+        list-style: none;
+
+        li {
+            padding: 0.4rem 0;
+            font-size: 0.95rem;
+            color: fade(@text-light, 80%);
+        }
+    }
+
+    .social-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .social-link {
+        display: block;
+        padding: 0.6rem 1rem;
+        border: 1px solid fade(@text-light, 25%);
+        border-radius: 8px;
+        color: @text-light;
+        text-decoration: none;
+        transition: background 0.2s, border-color 0.2s;
+
+        &:hover {
+            background: @primary-color;
+            border-color: @primary-color;
+            color: @secondary-color;
+        }
+    }
+
+    &-bottom {
+        padding: 1.5rem 0;
+        border-top: 1px solid fade(@text-light, 15%);
+        text-align: center;
+        font-size: 0.9rem;
+        color: fade(@text-light, 70%);
+    }
+
+    @media (max-width: @media_breakpoints[desktop]) {
+        padding: 3rem 0 0;
+
+        &-container {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 2rem;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[phone]) {
+        padding: 2rem 0 0;
+
+        &-container {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        &-title {
+            font-size: 1.3rem;
+        }
+
+        &-heading {
+            font-size: 1.1rem;
+        }
+    }
+}
