@@ -1,0 +1,181 @@
+.about-intro {
+    padding: 60px 0;
+    background: @bg-light;
+
+    &__container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    &__media {
+        display: flex;
+        justify-content: center;
+        padding: 2rem;
+        background: @text-light;
+        border: 1px solid @accent-color;
+        border-radius: 20px;
+        box-shadow: @shadow-lg;
+    }
+
+    &__img {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+    }
+}
+
+.about-heading {
+    font-size: 1.6rem;
+    color: @secondary-color;
+    margin-bottom: 0.8rem;
+}
+
+.about-text {
+    margin-bottom: 1rem;
+    color: fade(@text-dark, 85%);
+}
+
+.about-mv {
+    padding: 60px 0 20px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
+
+.about-card {
+    padding: 2rem;
+    background: @secondary-color;
+    border-radius: 14px;
+    box-shadow: @shadow;
+
+    &__title {
+        font-size: 1.5rem;
+        color: @primary-color;
+        margin-bottom: 0.6rem;
+    }
+
+    &__text {
+        color: @text-light;
+    }
+}
+
+.about-values {
+    padding: 40px 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+        margin-top: 1.5rem;
+    }
+}
+
+.about-value {
+    padding: 1.8rem 1.4rem;
+    text-align: center;
+    background: @bg-light;
+    border: 1px solid @accent-color;
+    border-radius: 12px;
+    box-shadow: @shadow;
+
+    &__icon {
+        font-size: 2.2rem;
+        margin-bottom: 0.6rem;
+    }
+
+    &__title {
+        font-size: 1.1rem;
+        color: @secondary-color;
+        margin-bottom: 0.3rem;
+    }
+
+    &__text {
+        font-size: 0.95rem;
+        color: fade(@text-dark, 80%);
+    }
+}
+
+.about-team {
+    padding: 40px 0 80px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        margin-top: 1.5rem;
+    }
+}
+
+.team-card {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: @text-light;
+    border: 1px solid @accent-color;
+    border-radius: 14px;
+    box-shadow: @shadow;
+    transition: transform 0.2s, box-shadow 0.2s;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: @shadow-lg;
+    }
+
+    &__icon {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.4rem;
+        background: @bg-light;
+        border: 2px solid @primary-color;
+        border-radius: 50%;
+    }
+
+    &__name {
+        font-size: 1.2rem;
+        color: @secondary-color;
+    }
+
+    &__role {
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        color: @primary-dark;
+    }
+
+    &__text {
+        font-size: 0.95rem;
+        color: fade(@text-dark, 80%);
+    }
+}
+
+@media (max-width: @media_breakpoints[desktop]) {
+    .about-values__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: @media_breakpoints[tablet]) {
+    .about-intro__container,
+    .about-mv__grid,
+    .about-team__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro__media {
+        order: -1;
+    }
+}
+
+@media (max-width: @media_breakpoints[phone]) {
+    .about-values__grid {
+        grid-template-columns: 1fr;
+    }
+}
