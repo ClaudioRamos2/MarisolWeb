@@ -1,0 +1,111 @@
+<main class="pedidos">
+    <div class="pedidos__encabezado">
+        <h1>{{titulo}}</h1>
+        <p>{{subtitulo}}</p>
+    </div>
+
+    <form id="form-pedido" class="pedidos__layout" novalidate>
+        <div class="pedidos__campos">
+
+            <section class="card" id="seccion-carrito">
+                <h2>{{carrito_titulo}}</h2>
+                <div id="carrito-items"></div>
+                <p id="carrito-vacio" class="carrito__vacio">
+                    {{carrito_vacio_texto}}
+                    <a href="{{carrito_vacio_link_uri}}">{{carrito_vacio_link_txt}}</a>
+                </p>
+            </section>
+
+            <section class="card" id="seccion-servicio">
+                <h2>{{servicio_titulo}}</h2>
+                <div class="campos-grid">
+                    <label>
+                        {{servicio_tipo_label}}
+                        <select name="servicio_tipo" id="servicio-tipo">
+                            <option value="">{{servicio_tipo_placeholder}}</option>
+                            {{#each servicio_tipos}}
+                            <option value="{{valor}}">{{texto}}</option>
+                            {{/each}}
+                        </select>
+                    </label>
+                    <label>
+                        {{servicio_cantidad_label}}
+                        <input type="number" name="servicio_cantidad" id="servicio-cantidad" min="1" placeholder="{{servicio_cantidad_placeholder}}">
+                    </label>
+                    <label>
+                        {{servicio_tamano_label}}
+                        <select name="servicio_tamano" id="servicio-tamano">
+                            {{#each servicio_tamanos}}
+                            <option value="{{valor}}">{{texto}}</option>
+                            {{/each}}
+                        </select>
+                    </label>
+                    <label>
+                        {{servicio_color_label}}
+                        <select name="servicio_color" id="servicio-color">
+                            {{#each servicio_colores}}
+                            <option value="{{valor}}">{{texto}}</option>
+                            {{/each}}
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    {{servicio_archivo_label}}
+                    <input type="text" name="servicio_archivo" id="servicio-archivo" placeholder="{{servicio_archivo_placeholder}}">
+                </label>
+            </section>
+
+            <section class="card" id="seccion-datos">
+                <h2>{{datos_titulo}}</h2>
+                <div class="campos-grid">
+                    <label>
+                        {{nombre_label}}
+                        <input type="text" name="nombre" id="nombre" placeholder="{{nombre_placeholder}}" required>
+                    </label>
+                    <label>
+                        {{telefono_label}}
+                        <input type="tel" name="telefono" id="telefono" placeholder="{{telefono_placeholder}}" required>
+                    </label>
+                </div>
+
+                <fieldset class="entrega">
+                    <legend>{{entrega_label}}</legend>
+                    {{#each entrega_opciones}}
+                    <label>
+                        <input type="radio" name="entrega" value="{{valor}}" {{#if checked}}checked{{/if}}>
+                        {{texto}}
+                    </label>
+                    {{/each}}
+                </fieldset>
+
+                <label id="campo-direccion" hidden>
+                    {{direccion_label}}
+                    <input type="text" name="direccion" id="direccion" placeholder="{{direccion_placeholder}}">
+                </label>
+
+                <label>
+                    {{notas_label}}
+                    <textarea name="notas" id="notas" rows="3" placeholder="{{notas_placeholder}}"></textarea>
+                </label>
+            </section>
+        </div>
+
+        <aside class="card pedidos__resumen">
+            <h2>{{resumen_titulo}}</h2>
+            <div id="resumen-items"></div>
+            <div class="resumen__total">
+                <span>{{resumen_total_label}}</span>
+                <strong id="resumen-total">{{resumen_total_inicial}}</strong>
+            </div>
+            <button type="submit" id="btn-enviar">{{enviar_txt}}</button>
+            <p class="resumen__nota">{{resumen_nota}}</p>
+            <p id="form-error" class="form__error" hidden></p>
+        </aside>
+    </form>
+
+    <section id="confirmacion" class="card confirmacion" hidden>
+        <h2>{{confirmacion_titulo}}</h2>
+        <p>{{confirmacion_texto}} <strong id="numero-pedido"></strong></p>
+        <a id="btn-whatsapp" class="btn" href="#" data-numero="{{whatsapp_numero}}">{{whatsapp_btn_txt}}</a>
+    </section>
+</main>
