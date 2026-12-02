@@ -1,10 +1,14 @@
 import pedidosPageData from './pages/pedidosPage.js';
+import productosPageData from './pages/productosPage.js';
 
 export const getData = (page) => {
     let contextData = {};
     switch (page) {
         case '/pedidos.html':
             contextData = { ...pedidosPageData };
+            break;
+        case '/productos.html':
+            contextData = { ...productosPageData };
             break;
         default:
             contextData = { ...contextData };
