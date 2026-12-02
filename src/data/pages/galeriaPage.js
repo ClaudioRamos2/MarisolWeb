@@ -14,9 +14,9 @@ const galeriaPageData = {
                 imagen: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/encuadernado.jpeg"
             },
             {
-                categoria: "Trabajos Realizados",
-                titulo: "Impresiones y trabajos de secretaría",
-                imagen: ""
+                categoria: "Nuestro Local",
+                titulo: "Fachada principal, donde esperan los clientes",
+                imagen: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/frente.jpeg"
             },
             {
                 categoria: "Productos",
@@ -41,7 +41,7 @@ const galeriaPageData = {
             {
                 categoria: "Golosinas y refrescos",
                 titulo: "Variedad de golosinas y refrescos",
-                imagen: ""
+                imagen: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/dulceria.jpeg"
             },
             {
                 categoria: "Personal de atención",
