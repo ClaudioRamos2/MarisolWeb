@@ -1,0 +1,240 @@
+.pedidos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+
+    [hidden] {
+        display: none !important;
+    }
+
+    &__encabezado {
+        margin-bottom: 2rem;
+
+        h1 {
+            font-size: 2.2rem;
+            color: @secondary-color;
+            margin-bottom: 0.4rem;
+        }
+
+        p {
+            color: fade(@text-dark, 75%);
+        }
+    }
+
+    &__layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 340px;
+        gap: 24px;
+        align-items: start;
+    }
+
+    &__campos {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    &__resumen {
+        position: sticky;
+        top: 20px;
+    }
+
+    .card {
+        background: @bg-light;
+        border: 1px solid @accent-color;
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: @shadow;
+
+        h2 {
+            font-size: 1.15rem;
+            color: @secondary-color;
+            margin-bottom: 1rem;
+        }
+    }
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: @text-dark;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="number"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 0.65rem 0.8rem;
+        border: 1px solid darken(@accent-color, 10%);
+        border-radius: 8px;
+        background: @text-light;
+        color: @text-dark;
+        font: inherit;
+        font-weight: 400;
+
+        &:focus {
+            outline: none;
+            border-color: @primary-color;
+            box-shadow: 0 0 0 3px fade(@primary-color, 25%);
+        }
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    .campos-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 1rem;
+    }
+
+    .entrega {
+        border: none;
+        margin-bottom: 1rem;
+
+        legend {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        label {
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 0.5rem;
+            margin: 0 1.5rem 0 0;
+            font-weight: 400;
+            cursor: pointer;
+        }
+
+        input[type="radio"] {
+            accent-color: @primary-color;
+        }
+    }
+
+    .carrito__vacio {
+        text-align: center;
+        padding: 1.5rem 0;
+        color: fade(@text-dark, 75%);
+
+        a {
+            color: @secondary-color;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+    }
+
+    .resumen__total {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 1rem 0;
+        padding-top: 1rem;
+        border-top: 1px solid @accent-color;
+        font-size: 1.2rem;
+        color: @secondary-color;
+    }
+
+    .resumen__nota {
+        margin-top: 0.8rem;
+        text-align: center;
+        font-size: 0.85rem;
+        color: fade(@text-dark, 75%);
+    }
+
+    .form__error {
+        margin-top: 0.8rem;
+        padding: 0.6rem 0.8rem;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        color: @error-color;
+        background: fade(@error-color, 10%);
+    }
+
+    #btn-enviar,
+    .btn {
+        display: inline-block;
+        padding: 0.9rem 1.6rem;
+        border: none;
+        border-radius: 8px;
+        background: @primary-color;
+        color: @secondary-color;
+        font-size: 1rem;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+
+        &:hover {
+            transform: translateY(-1px);
+            box-shadow: @shadow-lg;
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+
+        &:focus-visible {
+            outline: 3px solid @secondary-color;
+            outline-offset: 2px;
+        }
+    }
+
+    #btn-enviar {
+        width: 100%;
+    }
+
+    .confirmacion {
+        margin-top: 24px;
+        text-align: center;
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        strong {
+            font-size: 1.3rem;
+            color: @secondary-color;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[desktop]) {
+        &__layout {
+            grid-template-columns: 1fr;
+        }
+
+        &__resumen {
+            position: static;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[tablet]) {
+        padding: 30px 15px 50px;
+
+        &__encabezado h1 {
+            font-size: 1.8rem;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[phone]) {
+        &__encabezado h1 {
+            font-size: 1.5rem;
+        }
+
+        .card {
+            padding: 1rem;
+        }
+
+        .campos-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
