@@ -10,7 +10,7 @@ export const getData = (page) => {
             break;
         case '/productos.html':
             contextData = { ...productosPageData };
-            break;s
+            break;
         default:
             contextData = { ...contextData };
     }
