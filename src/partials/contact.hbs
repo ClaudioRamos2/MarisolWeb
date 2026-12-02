@@ -1,0 +1,38 @@
+<section id="contacto" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">{{contact.titulo}}</h2>
+        <p class="section-subtitle">{{contact.subtitulo}}</p>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3 class="contact-info-title">{{contact.tituloEncargados}}</h3>
+                {{#each contact.encargados}}
+                <div class="info-item">
+                    <div class="info-icon">{{icono}}</div>
+                    <div class="info-content">
+                        <h4>{{nombre}}</h4>
+                        <p><strong>{{cargo}}</strong></p>
+                        <p>{{telefono}}</p>
+                        <p>{{detalle}}</p>
+                    </div>
+                </div>
+                {{/each}}
+            </div>
+
+            <div class="contact-info">
+                <h3 class="contact-info-title">{{contact.tituloTienda}}</h3>
+                {{#each contact.datosTienda}}
+                <div class="info-item">
+                    <div class="info-icon">{{icono}}</div>
+                    <div class="info-content">
+                        <h4>{{titulo}}</h4>
+                        {{#each lineas}}
+                        <p>{{this}}</p>
+                        {{/each}}
+                    </div>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </div>
+</section>
