@@ -102,3 +102,21 @@
         transition: transform 0.2s, box-shadow 0.2s;
     }
 }
+
+.product-card.suggested {
+    border-color: @primary-color;
+
+    &::before {
+        content: "Sugerido";
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        z-index: 1;
+        padding: 0.2rem 0.7rem;
+        border-radius: 999px;
+        background: @primary-color;
+        color: @secondary-color;
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+}
