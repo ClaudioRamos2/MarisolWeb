@@ -3,9 +3,18 @@ import productosPageData from './pages/productosPage.js';
 import globalData from './global.js';
 import contactosPageData from './pages/contactosPage.js';
 import galeriaPageData from './pages/galeriaPage.js';
+import indexPageData from './pages/indexPage.js';
+import nosotrosPageData from './pages/nosotrosPage.js';
+
 export const getData = (page) => {
     let contextData = {};
     switch (page) {
+        case '/index.html':
+            contextData = { ...indexPageData };
+            break;
+        case '/nosotros.html':
+            contextData = { ...nosotrosPageData };
+            break;
         case '/pedidos.html':
             contextData = { ...pedidosPageData };
             break;
@@ -25,5 +34,5 @@ export const getData = (page) => {
 };
 
 function getAllPageContext() {
-    return { ...globalData};
+    return { ...globalData };
 }
