@@ -1,0 +1,45 @@
+<main>
+    <section class="home-hero">
+        <div class="container home-hero__container">
+            <div class="home-hero__content">
+                <h1 class="home-hero__title">{{hero.titulo}}</h1>
+                <p class="home-hero__text">{{hero.subtitulo}}</p>
+                <div class="home-hero__actions">
+                    <a class="home-hero__btn" href="{{hero.boton_uri}}">{{hero.boton_txt}}</a>
+                    <a class="home-hero__btn home-hero__btn--outline" href="{{hero.boton2_uri}}">{{hero.boton2_txt}}</a>
+                </div>
+            </div>
+            <div class="home-hero__media">
+                <img class="home-hero__img" src="/{{hero.imagen}}" alt="{{hero.imagen_alt}}">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{destacados_titulo}}</h2>
+            <p class="section-subtitle">{{destacados_subtitulo}}</p>
+            <div class="features__grid">
+                {{#each destacados}}
+                <article class="feature-card">
+                    <div class="feature-card__icon" aria-hidden="true">{{icono}}</div>
+                    <h3 class="feature-card__title">{{titulo}}</h3>
+                    <p class="feature-card__text">{{descripcion}}</p>
+                </article>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">{{pricing_titulo}}</h2>
+            <p class="section-subtitle">{{pricing_subtitulo}}</p>
+            <div class="pricing__grid">
+                {{#each pricingCards}}
+                    {{> pricingCard}}
+                {{/each}}
+            </div>
+        </div>
+    </section>
+</main>
