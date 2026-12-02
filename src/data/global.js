@@ -47,8 +47,9 @@ const globalData = {
         ],
         "titulo_horarios": "Horarios",
         "horarios": [
-            "Lunes a viernes: 8:00 AM - 6:00 PM",
-            "Sábados: 8:00 AM - 1:00 PM",
+            "Lunes a viernes: 10:00 AM - 10:00 PM",
+            "Sábados: 10:00 AM - 11:00 PM",
+            "Domingos: CERRADO",
         ],
         "titulo_siguenos": "Síguenos",
         "siguenos": [
