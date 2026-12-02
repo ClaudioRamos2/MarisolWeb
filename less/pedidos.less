@@ -206,6 +206,110 @@
         }
     }
 
+
+    .carrito-item {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto auto;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.9rem 0;
+        border-top: 1px solid @accent-color;
+
+        &:first-child {
+            border-top: none;
+            padding-top: 0;
+        }
+
+        &__nombre {
+            font-weight: 600;
+            color: @secondary-color;
+        }
+
+        &__precio {
+            font-size: 0.9rem;
+            color: fade(@text-dark, 75%);
+        }
+
+        &__cantidad {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 2px;
+            border: 1px solid darken(@accent-color, 10%);
+            border-radius: 999px;
+            background: @text-light;
+
+            button {
+                width: 30px;
+                height: 30px;
+                border: none;
+                border-radius: 50%;
+                background: transparent;
+                color: @secondary-color;
+                font-size: 1.1rem;
+                font-weight: 700;
+                cursor: pointer;
+                transition: background 0.2s;
+
+                &:hover {
+                    background: @accent-color;
+                }
+
+                &:focus-visible {
+                    outline: 3px solid @primary-color;
+                    outline-offset: 1px;
+                }
+            }
+
+            span {
+                min-width: 1.6rem;
+                text-align: center;
+                font-weight: 600;
+            }
+        }
+
+        &__quitar {
+            border: none;
+            background: transparent;
+            color: @error-color;
+            font: inherit;
+            font-size: 0.85rem;
+            text-decoration: underline;
+            cursor: pointer;
+
+            &:hover {
+                color: darken(@error-color, 10%);
+            }
+
+            &:focus-visible {
+                outline: 3px solid @primary-color;
+                outline-offset: 2px;
+            }
+        }
+
+        @media (max-width: @media_breakpoints[phone]) {
+            grid-template-columns: minmax(0, 1fr) auto;
+
+            &__quitar {
+                grid-column: 1 / -1;
+                justify-self: start;
+            }
+        }
+    }
+
+    .resumen__fila {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.4rem 0;
+        font-size: 0.9rem;
+
+        span:last-child {
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    }
+
     @media (max-width: @media_breakpoints[desktop]) {
         &__layout {
             grid-template-columns: 1fr;
