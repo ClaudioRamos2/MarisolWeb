@@ -1,0 +1,19 @@
+<main class="productos">
+    <div class="container">
+        <header class="productos__encabezado">
+            <h1 class="section-title">{{titulo}}</h1>
+            <p class="section-subtitle">{{subtitulo}}</p>
+        </header>
+
+        <div class="productos__grid">
+            {{#each productCards}}
+                {{> productCard}}
+            {{/each}}
+        </div>
+
+        <aside class="productos__cta">
+            <p>{{productCards.length}} productos disponibles</p>
+            <a class="productos__cta-btn" href="{{pedido_cta_uri}}">{{pedido_cta_txt}}</a>
+        </aside>
+    </div>
+</main>
