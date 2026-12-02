@@ -56,3 +56,49 @@
         display: block;
     }
 }
+
+.product-card {
+    &__body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 0.5rem;
+        padding: 1.2rem;
+    }
+
+    &__title {
+        font-size: 1.1rem;
+        color: @secondary-color;
+    }
+
+    &__description {
+        flex: 1;
+        font-size: 0.9rem;
+        color: fade(@text-dark, 75%);
+    }
+
+    &__footer {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        margin-top: 0.5rem;
+    }
+
+    &__price {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: @primary-dark;
+    }
+
+    &__cta {
+        display: block;
+        padding: 0.7rem 1rem;
+        border-radius: 8px;
+        background: @primary-color;
+        color: @secondary-color;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+}
