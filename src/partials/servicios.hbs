@@ -1,0 +1,21 @@
+<section class="servicios">
+    <div class="container">
+        <h1 class="servicios-title">{{servicios_titulo}}</h1>
+        <p class="servicios-subtitle">{{servicios_subtitulo}}</p>
+
+        <div class="servicios-grid">
+            {{#each servicios}}
+            <article class="servicio-card">
+                <div class="servicio-body">
+                    <h3 class="servicio-nombre">{{nombre}}</h3>
+                    <p class="servicio-descripcion">{{descripcion}}</p>
+                    <p class="servicio-precio">{{precio}}</p>
+                    <a href="{{enlace}}" class="servicio-btn">{{texto_boton}}</a>
+                </div>
+            </article>
+            {{/each}}
+        </div>
+
+        <p class="servicios-nota">{{nota_precio}}</p>
+    </div>
+</section>
