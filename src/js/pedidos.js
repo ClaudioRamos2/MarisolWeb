@@ -1,3 +1,4 @@
+import pedidosPageData from "../data/pages/pedidosPage.js";
 import { guardarPedido } from "./firebase.js";
 import {
     obtenerCarrito,
@@ -22,9 +23,37 @@ const btnWhatsapp = document.getElementById("btn-whatsapp");
 
 const servicioTipo = document.getElementById("servicio-tipo");
 const servicioCantidad = document.getElementById("servicio-cantidad");
-const servicioTamano = document.getElementById("servicio-tamano");
-const servicioColor = document.getElementById("servicio-color");
 const servicioArchivo = document.getElementById("servicio-archivo");
+const servicioCampos = document.getElementById("servicio-campos");
+
+function pintarCamposServicio() {
+    const servicio = pedidosPageData.servicio_tipos.find((s) => s.valor === servicioTipo.value);
+    const campos = servicio ? servicio.campos : [];
+
+    servicioCampos.innerHTML = campos
+        .map((c) => {
+            if (c.tipo === "select") {
+                const opciones = c.opciones
+                    .map((o) => `<option value="${o.valor}">${o.texto}</option>`)
+                    .join("");
+                return `<label>${c.label}<select data-campo="${c.id}" data-label="${c.label}">${opciones}</select></label>`;
+            }
+            return `<label>${c.label}<input type="${c.tipo}" data-campo="${c.id}" data-label="${c.label}" placeholder="${c.placeholder || ""}"></label>`;
+        })
+        .join("");
+}
+
+function leerDetalles() {
+    return [...servicioCampos.querySelectorAll("[data-campo]")]
+        .map((el) => ({
+            campo: el.dataset.campo,
+            label: el.dataset.label,
+            valor: el.tagName === "SELECT" ? el.options[el.selectedIndex].text : el.value.trim(),
+        }))
+        .filter((d) => d.valor);
+}
+
+servicioTipo.addEventListener("change", pintarCamposServicio);
 
 function textoSeleccionado(select) {
     return select.options[select.selectedIndex].text;
@@ -132,8 +161,7 @@ form.addEventListener("submit", async (e) => {
         ? {
               tipo: servicioTipo.value,
               cantidad: cantidadServicio,
-              tamano: servicioTamano.value,
-              color: servicioColor.value,
+              detalles: leerDetalles(),
               archivo: servicioArchivo.value.trim(),
           }
         : null;
@@ -159,6 +187,7 @@ form.addEventListener("submit", async (e) => {
             lineas.push(
                 `- Servicio: ${textoSeleccionado(servicioTipo)} (${servicio.cantidad}), por cotizar`
             );
+            servicio.detalles.forEach((d) => lineas.push(`   ${d.label}: ${d.valor}`));
         }
         const mensaje =
             `Hola, hice el pedido ${numero}.\n` +

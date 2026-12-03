@@ -32,23 +32,8 @@
                         {{servicio_cantidad_label}}
                         <input type="number" name="servicio_cantidad" id="servicio-cantidad" min="1" placeholder="{{servicio_cantidad_placeholder}}">
                     </label>
-                    <label>
-                        {{servicio_tamano_label}}
-                        <select name="servicio_tamano" id="servicio-tamano">
-                            {{#each servicio_tamanos}}
-                            <option value="{{valor}}">{{texto}}</option>
-                            {{/each}}
-                        </select>
-                    </label>
-                    <label>
-                        {{servicio_color_label}}
-                        <select name="servicio_color" id="servicio-color">
-                            {{#each servicio_colores}}
-                            <option value="{{valor}}">{{texto}}</option>
-                            {{/each}}
-                        </select>
-                    </label>
                 </div>
+                <div id="servicio-campos" class="campos-grid"></div>
                 <label>
                     {{servicio_archivo_label}}
                     <input type="text" name="servicio_archivo" id="servicio-archivo" placeholder="{{servicio_archivo_placeholder}}">
