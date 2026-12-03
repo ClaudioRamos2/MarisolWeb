@@ -5,6 +5,7 @@ import contactosPageData from './pages/contactosPage.js';
 import galeriaPageData from './pages/galeriaPage.js';
 import indexPageData from './pages/indexPage.js';
 import nosotrosPageData from './pages/nosotrosPage.js';
+import serviciosPageData from './pages/serviciosPage.js';
 
 export const getData = (page) => {
     let contextData = {};
@@ -20,6 +21,9 @@ export const getData = (page) => {
             break;
         case '/productos.html':
             contextData = { ...productosPageData };
+            break;
+        case '/servicios.html':
+            contextData = { ...serviciosPageData };
             break;
         case '/contactos.html':
             contextData = { ...contactosPageData };
