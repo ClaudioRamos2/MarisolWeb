@@ -1,0 +1,96 @@
+.servicios {
+    padding: 60px 0;
+}
+
+.servicios-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: @secondary-color;
+    margin-bottom: 0.5rem;
+}
+
+.servicios-subtitle {
+    font-size: 1.1rem;
+    color: @secondary-color;
+    opacity: 0.8;
+    margin-bottom: 2.5rem;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.servicio-card {
+    display: flex;
+    flex-direction: column;
+    background-color: @bg-light;
+    border: 1px solid @accent-color;
+    border-radius: 12px;
+    box-shadow: @shadow;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: @shadow-lg;
+    }
+}
+
+
+.servicio-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+.servicio-nombre {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: @text-dark;
+    margin-bottom: 0.6rem;
+}
+
+.servicio-descripcion {
+    font-size: 0.95rem;
+    color: @text-dark;
+    opacity: 0.8;
+    margin-bottom: 1rem;
+}
+
+.servicio-precio {
+    font-size: 1rem;
+    font-weight: 700;
+    color: @primary-dark;
+    margin-bottom: 1.2rem;
+    margin-top: auto;
+}
+
+.servicio-btn {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    font-weight: 700;
+    color: @text-dark;
+    background-color: @primary-color;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+        background-color: @primary-dark;
+        color: @text-light;
+    }
+}
+
+.servicios-nota {
+    margin-top: 2.5rem;
+    padding: 1.2rem 1.5rem;
+    font-size: 1rem;
+    color: @text-dark;
+    background-color: @bg-light;
+    border-left: 4px solid @primary-color;
+    border-radius: 6px;
+}
