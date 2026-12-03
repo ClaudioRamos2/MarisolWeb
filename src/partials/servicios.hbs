@@ -6,6 +6,9 @@
         <div class="servicios-grid">
             {{#each servicios}}
             <article class="servicio-card">
+                <div class="servicio-imagen">
+                    <img src="{{imagen}}" alt="{{nombre}}">
+                </div>
                 <div class="servicio-body">
                     <h3 class="servicio-nombre">{{nombre}}</h3>
                     <p class="servicio-descripcion">{{descripcion}}</p>
