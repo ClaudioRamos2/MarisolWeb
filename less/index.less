@@ -49,13 +49,6 @@
         margin-bottom: 1.5rem;
     }
 
-    &__logo {
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        box-shadow: @shadow;
-    }
-
     &__brand-name {
         font-size: 1.2rem;
         font-weight: 700;
@@ -112,80 +105,22 @@
             }
         }
     }
-
-    &__categories {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 2rem;
-        list-style: none;
-    }
-
-    &__category {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        padding: 0.4rem 0.9rem;
-        font-size: 0.9rem;
-        font-weight: 600;
-        color: @secondary-color;
-        background: fade(@text-light, 94%);
-        border-left: 4px solid @primary-color;
-        border-radius: 999px;
-    }
 }
 
 .features {
     padding: 60px 0;
-
-    &__grid {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 24px;
-    }
-}
-
-.feature-card {
-    padding: 2rem 1.5rem;
-    text-align: center;
-    background: @bg-light;
-    border: 1px solid @accent-color;
-    border-radius: 12px;
-    box-shadow: @shadow;
-    transition: transform 0.2s, box-shadow 0.2s;
-
-    &:hover {
-        transform: translateY(-4px);
-        box-shadow: @shadow-lg;
-    }
-
-    &__icon {
-        font-size: 2.4rem;
-        margin-bottom: 0.8rem;
-    }
-
-    &__title {
-        font-size: 1.15rem;
-        color: @secondary-color;
-        margin-bottom: 0.4rem;
-    }
-
-    &__text {
-        font-size: 0.95rem;
-        color: fade(@text-dark, 80%);
-    }
 }
 
 .pricing {
     padding: 60px 0 80px;
     background: @bg-light;
+}
 
-    &__grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 28px;
-        align-items: stretch;
-    }
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-top: 1.5rem;
 }
 
 .pricing-card {
@@ -200,16 +135,14 @@
     box-shadow: @shadow;
 
     &__media {
-        display: flex;
-        justify-content: center;
-        padding: 1.5rem;
         border-bottom: 1px solid @accent-color;
     }
 
     &__img {
-        width: 160px;
-        height: 160px;
-        object-fit: contain;
+        display: block;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
     }
 
     &__body {
@@ -262,6 +195,7 @@
             position: absolute;
             top: 12px;
             right: 12px;
+            z-index: 1;
             padding: 0.25rem 0.7rem;
             font-size: 0.75rem;
             font-weight: 700;
@@ -280,36 +214,18 @@
     }
 }
 
-@media (max-width: @media_breakpoints[desktop]) {
-    .features__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
 @media (max-width: @media_breakpoints[tablet]) {
     .home-hero {
+        min-height: auto;
         padding: 50px 0;
 
-        &__container {
-            grid-template-columns: 1fr;
-            text-align: center;
+        &::before {
+            background: fade(@secondary-color, 82%);
         }
 
         &__title {
             font-size: 2.2rem;
         }
-
-        &__actions {
-            justify-content: center;
-        }
-
-        &__media {
-            order: -1;
-        }
-    }
-
-    .pricing__grid {
-        grid-template-columns: 1fr;
     }
 
     .pricing-card.suggested {
@@ -318,10 +234,6 @@
 }
 
 @media (max-width: @media_breakpoints[phone]) {
-    .features__grid {
-        grid-template-columns: 1fr;
-    }
-
     .home-hero__title {
         font-size: 1.8rem;
     }
