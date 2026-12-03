@@ -1,13 +1,26 @@
 const indexPageData = {
-    hero: {
-        titulo: "Todo lo que necesitas, sin salir de casa",
-        subtitulo: "Papelería, cosméticos, golosinas, medicamentos, ropa y accesorios tecnológicos, además de servicios secretariales y elaboración de currículos. Consulta nuestros productos y haz tu pedido desde aquí.",
+            hero: {
+        marca: "Papelería Marisol",
+        titulo: "Tu papelería de confianza, ahora también en línea",
+        subtitulo: "Papelería, cosméticos, golosinas, ropa, tecnología y servicios secretariales en un solo lugar. Consulta lo que necesitas y haz tu pedido desde aquí.",
         imagen: "logoapp.png",
         imagen_alt: "Logo de Papelería Marisol",
+        fondo: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
+        fondo_alt: "Fachada del local de Papelería Marisol",
         boton_txt: "Hacer pedido",
         boton_uri: "pedidos.html",
         boton2_txt: "Ver productos",
-        boton2_uri: "productos.html"
+        boton2_uri: "productos.html",
+        categorias: [
+            { "icono": "✏️", "nombre": "Papelería y útiles" },
+            { "icono": "💄", "nombre": "Cosméticos" },
+            { "icono": "🍬", "nombre": "Golosinas" },
+            { "icono": "💊", "nombre": "Medicamentos" },
+            { "icono": "👕", "nombre": "Ropa y chancletas" },
+            { "icono": "🔌", "nombre": "Accesorios tecnológicos" },
+            { "icono": "🖨️", "nombre": "Servicios secretariales" },
+            { "icono": "📄", "nombre": "Currículos" }
+        ]
     },
     destacados_titulo: "¿Qué ofrecemos?",
     destacados_subtitulo: "Una gran variedad de productos y servicios en un solo lugar.",

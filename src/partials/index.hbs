@@ -1,16 +1,26 @@
 <main>
-    <section class="home-hero">
+            <section class="home-hero">
+        <img class="home-hero__bg" src="{{hero.fondo}}" alt="{{hero.fondo_alt}}">
         <div class="container home-hero__container">
             <div class="home-hero__content">
+                <div class="home-hero__brand">
+                    <img class="home-hero__logo" src="/{{hero.imagen}}" alt="{{hero.imagen_alt}}" width="64" height="64">
+                    <span class="home-hero__brand-name">{{hero.marca}}</span>
+                </div>
                 <h1 class="home-hero__title">{{hero.titulo}}</h1>
                 <p class="home-hero__text">{{hero.subtitulo}}</p>
                 <div class="home-hero__actions">
                     <a class="home-hero__btn" href="{{hero.boton_uri}}">{{hero.boton_txt}}</a>
                     <a class="home-hero__btn home-hero__btn--outline" href="{{hero.boton2_uri}}">{{hero.boton2_txt}}</a>
                 </div>
-            </div>
-            <div class="home-hero__media">
-                <img class="home-hero__img" src="/{{hero.imagen}}" alt="{{hero.imagen_alt}}">
+                <ul class="home-hero__categories">
+                    {{#each hero.categorias}}
+                    <li class="home-hero__category">
+                        <span aria-hidden="true">{{icono}}</span>
+                        <span>{{nombre}}</span>
+                    </li>
+                    {{/each}}
+                </ul>
             </div>
         </div>
     </section>

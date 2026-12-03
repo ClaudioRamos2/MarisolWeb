@@ -1,24 +1,79 @@
 .home-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 560px;
     padding: 80px 0;
-    background: @bg-light;
+    overflow: hidden;
+    background: @secondary-color;
+
+    &__bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        background: linear-gradient(
+            90deg,
+            fade(@secondary-color, 92%) 0%,
+            fade(@secondary-color, 70%) 55%,
+            fade(@secondary-color, 35%) 100%
+        );
+    }
 
     &__container {
-        display: grid;
-        grid-template-columns: 1.1fr 0.9fr;
-        gap: 3rem;
+        position: relative;
+        z-index: 2;
+        width: 100%;
+    }
+
+    &__content {
+        max-width: 660px;
+    }
+
+    &__brand {
+        display: flex;
         align-items: center;
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    &__logo {
+        width: 64px;
+        height: 64px;
+        border-radius: 14px;
+        box-shadow: @shadow;
+    }
+
+    &__brand-name {
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: @accent-color;
     }
 
     &__title {
         font-size: 3rem;
         line-height: 1.15;
-        color: @secondary-color;
+        color: @text-light;
         margin-bottom: 1rem;
     }
 
     &__text {
         font-size: 1.1rem;
-        color: fade(@text-dark, 80%);
+        color: fade(@text-light, 90%);
         margin-bottom: 2rem;
     }
 
@@ -46,33 +101,37 @@
         }
 
         &--outline {
-            color: @secondary-color;
+            color: @text-light;
             background: transparent;
-            border-color: @secondary-color;
+            border-color: @text-light;
 
             &:hover {
-                color: @text-light;
-                background: @secondary-color;
-                border-color: @secondary-color;
+                color: @secondary-color;
+                background: @text-light;
+                border-color: @text-light;
             }
         }
     }
 
-    &__media {
+    &__categories {
         display: flex;
-        justify-content: center;
-        padding: 2rem;
-        background: @text-light;
-        border: 1px solid @accent-color;
-        border-radius: 20px;
-        box-shadow: @shadow-lg;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 2rem;
+        list-style: none;
     }
 
-    &__img {
-        display: block;
-        width: 100%;
-        max-width: 360px;
-        height: auto;
+    &__category {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.4rem 0.9rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: @secondary-color;
+        background: fade(@text-light, 94%);
+        border-left: 4px solid @primary-color;
+        border-radius: 999px;
     }
 }
 
