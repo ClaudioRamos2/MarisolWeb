@@ -19,6 +19,14 @@ const globalData = {
             "nombre": "Galería",
         },
         {
+            "enlace": "blog.html",
+            "nombre": "Blog",
+        },
+        {
+            "enlace": "preguntas.html",
+            "nombre": "Preguntas Frecuentes",
+        },
+        {
             "enlace": "nosotros.html",
             "nombre": "Nosotros",
         },
