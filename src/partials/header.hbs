@@ -1,19 +1,19 @@
 <header class="navbar">
     <div class="container navbar-container">
         <a class="navbar-brand" href="index.html">
-            <img src="/{{navbar.imagen}}" alt="{{navbar.logo}}" class="logo-img">
-            <span class="logo">{{navbar.logo}}</span>
+            <img src="/{{navbar_imagen}}" alt="{{navbar_logo}}" class="logo-img">
+            <span class="logo">{{navbar_logo}}</span>
         </a>
 
         <nav class="navbar-nav" id="navbar-nav">
             <ul class="navbar-menu">
-                {{#each navbar.menu}}
+                {{#each navbar_menu}}
                 <li><a href="{{enlace}}">{{nombre}}</a></li>
                 {{/each}}
             </ul>
         </nav>
 
-        <a href="{{navbar.boton_uri}}" class="btn btn-pedido">{{navbar.boton_txt}}</a>
+        <a href="{{navbar_boton_uri}}" class="btn btn-pedido">{{navbar_boton_txt}}</a>
 
         <button type="button" class="navbar-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbar-nav">
             <span class="navbar-toggle__bar"></span>
