@@ -1,7 +1,16 @@
 const nosotrosPageData = {
     about: {
+         marca: "Papelería Marisol",
         titulo: "Sobre nosotros",
-        subtitulo: "Papelería Marisol: variedad de productos y servicios en Tegucigalpa.",
+        subtitulo: "Una papelería con gran variedad de productos y servicios en Tegucigalpa, ahora también en línea.",
+        imagen: "logoapp.png",
+        imagen_alt: "Logo de Papelería Marisol",
+        fondo: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
+        fondo_alt: "Fachada del local de Papelería Marisol",
+        boton_txt: "¡Contáctanos!",
+        boton_uri: "contactos.html",
+        boton2_txt: "Ver productos",
+        boton2_uri: "productos.html",
         historia_titulo: "¿Quiénes somos?",
         historia: [
             "Papelería Marisol es un negocio que ofrece una gran variedad de productos y servicios: artículos de papelería, cosméticos, golosinas, medicamentos, ropa, chancletas y accesorios tecnológicos. También brindamos servicios secretariales y elaboración de currículos.",
