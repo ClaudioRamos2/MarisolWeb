@@ -1,26 +1,17 @@
 <main>
-            <section class="home-hero">
-        <img class="home-hero__bg" src="{{hero.fondo}}" alt="{{hero.fondo_alt}}">
+    <section class="home-hero">
+        <img class="home-hero__bg" src="{{hero_fondo}}" alt="{{hero_fondo_alt}}">
         <div class="container home-hero__container">
             <div class="home-hero__content">
                 <div class="home-hero__brand">
-                    
-                    <span class="home-hero__brand-name">{{hero.marca}}</span>
+                    <span class="home-hero__brand-name">{{hero_marca}}</span>
                 </div>
-                <h1 class="home-hero__title">{{hero.titulo}}</h1>
-                <p class="home-hero__text">{{hero.subtitulo}}</p>
+                <h1 class="home-hero__title">{{hero_titulo}}</h1>
+                <p class="home-hero__text">{{hero_subtitulo}}</p>
                 <div class="home-hero__actions">
-                    <a class="home-hero__btn" href="{{hero.boton_uri}}">{{hero.boton_txt}}</a>
-                    <a class="home-hero__btn home-hero__btn--outline" href="{{hero.boton2_uri}}">{{hero.boton2_txt}}</a>
+                    <a class="home-hero__btn" href="{{hero_boton_uri}}">{{hero_boton_txt}}</a>
+                    <a class="home-hero__btn home-hero__btn--outline" href="{{hero_boton2_uri}}">{{hero_boton2_txt}}</a>
                 </div>
-                <ul class="home-hero__categories">
-                    {{#each hero.categorias}}
-                    <li class="home-hero__category">
-                        <span aria-hidden="true">{{icono}}</span>
-                        <span>{{nombre}}</span>
-                    </li>
-                    {{/each}}
-                </ul>
             </div>
         </div>
     </section>
@@ -29,13 +20,9 @@
         <div class="container">
             <h2 class="section-title">{{destacados_titulo}}</h2>
             <p class="section-subtitle">{{destacados_subtitulo}}</p>
-            <div class="features__grid">
-                {{#each destacados}}
-                <article class="feature-card">
-                    <div class="feature-card__icon" aria-hidden="true">{{icono}}</div>
-                    <h3 class="feature-card__title">{{titulo}}</h3>
-                    <p class="feature-card__text">{{descripcion}}</p>
-                </article>
+            <div class="cards-grid">
+                {{#each featureCards}}
+                    {{> pricingCard}}
                 {{/each}}
             </div>
         </div>
@@ -45,7 +32,7 @@
         <div class="container">
             <h2 class="section-title">{{pricing_titulo}}</h2>
             <p class="section-subtitle">{{pricing_subtitulo}}</p>
-            <div class="pricing__grid">
+            <div class="cards-grid">
                 {{#each pricingCards}}
                     {{> pricingCard}}
                 {{/each}}

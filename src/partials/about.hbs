@@ -1,16 +1,16 @@
 <main class="about">
-        <section class="home-hero">
-        <img class="home-hero__bg" src="{{about.fondo}}" alt="{{about.fondo_alt}}">
+    <section class="home-hero">
+        <img class="home-hero__bg" src="{{hero_fondo}}" alt="{{hero_fondo_alt}}">
         <div class="container home-hero__container">
             <div class="home-hero__content">
                 <div class="home-hero__brand">
-                    <span class="home-hero__brand-name">{{about.marca}}</span>
+                    <span class="home-hero__brand-name">{{hero_marca}}</span>
                 </div>
-                <h1 class="home-hero__title">{{about.titulo}}</h1>
-                <p class="home-hero__text">{{about.subtitulo}}</p>
+                <h1 class="home-hero__title">{{hero_titulo}}</h1>
+                <p class="home-hero__text">{{hero_subtitulo}}</p>
                 <div class="home-hero__actions">
-                    <a class="home-hero__btn" href="{{about.boton_uri}}">{{about.boton_txt}}</a>
-                    <a class="home-hero__btn home-hero__btn--outline" href="{{about.boton2_uri}}">{{about.boton2_txt}}</a>
+                    <a class="home-hero__btn" href="{{hero_boton_uri}}">{{hero_boton_txt}}</a>
+                    <a class="home-hero__btn home-hero__btn--outline" href="{{hero_boton2_uri}}">{{hero_boton2_txt}}</a>
                 </div>
             </div>
         </div>
@@ -18,51 +18,40 @@
 
     <section class="about-story">
         <div class="container about-story__container">
-            <h2 class="about-heading">{{about.historia_titulo}}</h2>
-            {{#each about.historia}}
+            <h2 class="about-heading">{{historia_titulo}}</h2>
+            {{#each historia_parrafos}}
             <p class="about-text">{{this}}</p>
             {{/each}}
         </div>
     </section>
-    <section class="about-mv">
-        <div class="container about-mv__grid">
-            <article class="about-card">
-                <h2 class="about-card__title">{{about.mision_titulo}}</h2>
-                <p class="about-card__text">{{about.mision}}</p>
-            </article>
-            <article class="about-card">
-                <h2 class="about-card__title">{{about.vision_titulo}}</h2>
-                <p class="about-card__text">{{about.vision}}</p>
-            </article>
-        </div>
-    </section>
 
-    <section class="about-values">
+    <section class="features">
         <div class="container">
-            <h2 class="section-title">{{about.valores_titulo}}</h2>
-            <div class="about-values__grid">
-                {{#each about.valores}}
-                <article class="about-value">
-                    <div class="about-value__icon" aria-hidden="true">{{icono}}</div>
-                    <h3 class="about-value__title">{{titulo}}</h3>
-                    <p class="about-value__text">{{descripcion}}</p>
-                </article>
+            <div class="cards-grid">
+                {{#each missionCards}}
+                    {{> pricingCard}}
                 {{/each}}
             </div>
         </div>
     </section>
 
-    <section class="about-team">
+    <section class="pricing">
         <div class="container">
-            <h2 class="section-title">{{about.equipo_titulo}}</h2>
-            <div class="about-team__grid">
-                {{#each about.equipo}}
-                <article class="team-card">
-                    <div class="team-card__icon" aria-hidden="true">{{icono}}</div>
-                    <h3 class="team-card__name">{{nombre}}</h3>
-                    <p class="team-card__role">{{cargo}}</p>
-                    <p class="team-card__text">{{detalle}}</p>
-                </article>
+            <h2 class="section-title">{{valores_titulo}}</h2>
+            <div class="cards-grid">
+                {{#each valueCards}}
+                    {{> pricingCard}}
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{equipo_titulo}}</h2>
+            <div class="cards-grid">
+                {{#each teamCards}}
+                    {{> pricingCard}}
                 {{/each}}
             </div>
         </div>
