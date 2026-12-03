@@ -1,67 +1,64 @@
 const indexPageData = {
-            hero: {
-        marca: "Papelería Marisol",
-        titulo: "Tu papelería de confianza, ahora también en línea",
-        subtitulo: "Papelería, cosméticos, golosinas, ropa, tecnología y servicios secretariales en un solo lugar. Consulta lo que necesitas y haz tu pedido desde aquí.",
-        imagen: "logoapp.png",
-        imagen_alt: "Logo de Papelería Marisol",
-        fondo: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
-        fondo_alt: "Fachada del local de Papelería Marisol",
-        boton_txt: "¡Contáctanos!",
-        boton_uri: "contactos.html",
-        boton2_txt: "Ver productos",
-        boton2_uri: "productos.html",
-        categorias: [
-            { "icono": "✏️", "nombre": "Papelería y útiles" },
-            { "icono": "💄", "nombre": "Cosméticos" },
-            { "icono": "🍬", "nombre": "Golosinas" },
-            { "icono": "💊", "nombre": "Medicamentos" },
-            { "icono": "👕", "nombre": "Ropa y chancletas" },
-            { "icono": "🔌", "nombre": "Accesorios tecnológicos" },
-            { "icono": "🖨️", "nombre": "Servicios secretariales" },
-            { "icono": "📄", "nombre": "Currículos" }
-        ]
-    },
-    destacados_titulo: "¿Qué ofrecemos?",
-    destacados_subtitulo: "Una gran variedad de productos y servicios en un solo lugar.",
-    destacados: [
+    "pagina_titulo": "Inicio",
+    "hero_marca": "Papelería Marisol",
+    "hero_titulo": "Tu papelería de confianza, ahora también en línea",
+    "hero_subtitulo": "Papelería, cosméticos, golosinas, ropa, tecnología y servicios secretariales en un solo lugar. Consulta lo que necesitas y haz tu pedido desde aquí.",
+    "hero_fondo": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
+    "hero_fondo_alt": "Fachada del local de Papelería Marisol",
+    "hero_boton_txt": "¡Contáctanos!",
+    "hero_boton_uri": "contactos.html",
+    "hero_boton2_txt": "Ver productos",
+    "hero_boton2_uri": "productos.html",
+    "destacados_titulo": "¿Qué ofrecemos?",
+    "destacados_subtitulo": "Una gran variedad de productos y servicios en un solo lugar.",
+    featureCards: [
         {
-            "icono": "✏️",
-            "titulo": "Papelería y útiles",
-            "descripcion": "Artículos de papelería para la escuela, la oficina y el hogar."
-        },
-        {
-            "icono": "💄",
-            "titulo": "Cosméticos y golosinas",
-            "descripcion": "Cosméticos, golosinas y variedades para toda ocasión."
-        },
-        {
-            "icono": "🔌",
-            "titulo": "Accesorios tecnológicos",
-            "descripcion": "Accesorios tecnológicos para tu celular y tu computadora."
-        },
-        {
-            "icono": "🖨️",
-            "titulo": "Servicios secretariales",
-            "descripcion": "Trabajos de secretaría y elaboración de currículos."
-        }
-    ],
-    pricing_titulo: "Servicios y productos destacados",
-    pricing_subtitulo: "Pregúntanos por lo que necesitas y confirma la disponibilidad antes de venir.",
-        pricingCards: [
-        {
-            "card_img": "/producto_01.svg",
-            "card_img_alt": "Útiles de papelería",
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/utiles.jpeg",
+            "card_img_alt": "Surtido de útiles escolares y papelería",
             "card_title": "Papelería y útiles",
-            "card_description": "Consulta nuestro catálogo y revisa si el producto que buscas está disponible.",
-            "card_price": "Ver catálogo",
+            "card_description": "Artículos de papelería para la escuela, la oficina y el hogar.",
+            "card_price": "",
             "card_cta_uri": "productos.html",
             "card_cta_txt": "Ver productos",
             "card_class": ""
         },
         {
-            "card_img": "/producto_02.svg",
-            "card_img_alt": "Pedido de productos",
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/maquillaje.jpeg",
+            "card_img_alt": "Cosméticos, accesorios y variedades",
+            "card_title": "Cosméticos y variedades",
+            "card_description": "Cosméticos, accesorios y variedades para toda ocasión.",
+            "card_price": "",
+            "card_cta_uri": "productos.html",
+            "card_cta_txt": "Ver productos",
+            "card_class": ""
+        },
+        {
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/juguetes.jpeg",
+            "card_img_alt": "Juguetes y dulces para toda ocasión",
+            "card_title": "Juguetes y golosinas",
+            "card_description": "Juguetes, golosinas y refrescos para toda ocasión.",
+            "card_price": "",
+            "card_cta_uri": "productos.html",
+            "card_cta_txt": "Ver productos",
+            "card_class": ""
+        }
+    ],
+    "pricing_titulo": "Atención y pedidos",
+    "pricing_subtitulo": "Visítanos, pide desde la página o solicita nuestros servicios.",
+    pricingCards: [
+        {
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
+            "card_img_alt": "Fachada del local de Papelería Marisol",
+            "card_title": "Visítanos",
+            "card_description": "Estamos en Tegucigalpa. Consulta nuestra ubicación, horario y medios de contacto.",
+            "card_price": "Ven a vernos",
+            "card_cta_uri": "contactos.html",
+            "card_cta_txt": "Contáctanos",
+            "card_class": ""
+        },
+        {
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/personal.jpeg",
+            "card_img_alt": "Personal de Papelería Marisol atendiendo a los clientes",
             "card_title": "Haz tu pedido",
             "card_description": "Pide tus productos desde la página y nosotros te confirmamos la disponibilidad.",
             "card_price": "Sin salir de casa",
@@ -70,11 +67,11 @@ const indexPageData = {
             "card_class": "suggested"
         },
         {
-            "card_img": "/producto_03.svg",
-            "card_img_alt": "Documentos de secretaría y currículos",
+            "card_img": "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/encuadernado.jpeg",
+            "card_img_alt": "Encuadernado de documentos con anillo plástico",
             "card_title": "Currículos y secretaría",
             "card_description": "Elaboramos tu currículo y realizamos trabajos de secretaría para estudiantes y oficinas.",
-            "card_price": "Conoce los servicios",
+            "card_price": "Solicita el servicio",
             "card_cta_uri": "servicios.html",
             "card_cta_txt": "Ver servicios",
             "card_class": ""
