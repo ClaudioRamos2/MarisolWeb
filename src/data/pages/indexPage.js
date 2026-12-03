@@ -7,8 +7,8 @@ const indexPageData = {
         imagen_alt: "Logo de Papelería Marisol",
         fondo: "https://raw.githubusercontent.com/GeorgeJJR/Fotos/main/marisolweb/fachada.jpeg",
         fondo_alt: "Fachada del local de Papelería Marisol",
-        boton_txt: "Hacer pedido",
-        boton_uri: "pedidos.html",
+        boton_txt: "¡Contáctanos!",
+        boton_uri: "contactos.html",
         boton2_txt: "Ver productos",
         boton2_uri: "productos.html",
         categorias: [
