@@ -1,0 +1,43 @@
+<section id="testimonios" class="testimonios">
+    <div class="container">
+        <div class="testimonios__encabezado">
+            <h2 class="section-title">{{testimonios_titulo}}</h2>
+            <p class="section-subtitle">{{testimonios_subtitulo}}</p>
+        </div>
+
+        <div class="testimonios__layout">
+            <div class="testimonios__lista-wrap">
+                <div id="testimonios-lista" class="testimonios__lista"></div>
+                <p id="testimonios-estado" class="feedback__estado">{{testimonios_cargando}}</p>
+            </div>
+
+            <aside class="feedback-card">
+                <h3>{{testimonios_form_titulo}}</h3>
+                <form id="form-testimonio" novalidate>
+                    <label>
+                        {{testimonios_nombre_label}}
+                        <input type="text" id="t-nombre" maxlength="60" placeholder="{{testimonios_nombre_placeholder}}" required>
+                    </label>
+
+                    <fieldset class="estrellas-input">
+                        <legend>{{testimonios_calificacion_label}}</legend>
+                        <div class="estrellas-input__grupo">
+                            {{#each testimonios_estrellas}}
+                            <input type="radio" name="calificacion" id="estrella-{{this}}" value="{{this}}">
+                            <label for="estrella-{{this}}" title="{{this}} de 5" aria-label="{{this}} de 5">★</label>
+                            {{/each}}
+                        </div>
+                    </fieldset>
+
+                    <label>
+                        {{testimonios_mensaje_label}}
+                        <textarea id="t-mensaje" rows="4" maxlength="400" placeholder="{{testimonios_mensaje_placeholder}}" required></textarea>
+                    </label>
+
+                    <button type="submit" id="t-enviar" class="btn">{{testimonios_enviar_txt}}</button>
+                    <p id="t-mensaje-form" class="feedback__msg" hidden></p>
+                </form>
+            </aside>
+        </div>
+    </div>
+</section>

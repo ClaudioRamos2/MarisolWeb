@@ -1,0 +1,181 @@
+.feedback-card {
+    background: @text-light;
+    border: 1px solid @accent-color;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: @shadow;
+    align-self: start;
+    position: sticky;
+    top: 20px;
+
+    h3 {
+        font-size: 1.4rem;
+        color: @secondary-color;
+        margin-bottom: 1.2rem;
+    }
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    input[type="text"],
+    textarea {
+        width: 100%;
+        padding: 0.65rem 0.8rem;
+        border: 1px solid darken(@accent-color, 10%);
+        border-radius: 8px;
+        background: @bg-light;
+        color: @text-dark;
+        font: inherit;
+        font-weight: 400;
+
+        &:focus {
+            outline: none;
+            border-color: @primary-color;
+            box-shadow: 0 0 0 3px fade(@primary-color, 25%);
+        }
+    }
+
+    textarea { resize: vertical; }
+
+    .btn {
+        width: 100%;
+        border: none;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 600;
+        padding: 0.8rem 1rem;
+        border-radius: 8px;
+        background: @primary-color;
+        color: @text-light;
+        transition: background 0.2s;
+
+        &:hover { background: @primary-dark; }
+        &:disabled { opacity: 0.6; cursor: not-allowed; }
+    }
+}
+
+.feedback__estado {
+    text-align: center;
+    padding: 1.5rem 0;
+    color: fade(@text-dark, 75%);
+}
+
+.feedback__msg {
+    margin-top: 1rem;
+    padding: 0.7rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+
+    &[hidden] { display: none; }
+    &--ok { background: #E6F4EA; color: #1E6B35; }
+    &--error { background: #FDECEA; color: @error-color; }
+}
+
+
+.testimonios {
+    padding: 60px 0;
+    background: @bg-light;
+
+    &__encabezado { text-align: center; margin-bottom: 2.5rem; }
+
+    &__layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 360px;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    &__lista {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+}
+
+.testimonio-card {
+    background: @text-light;
+    border: 1px solid @accent-color;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: @shadow;
+
+    &__estrellas {
+        color: @primary-color;
+        font-size: 1.2rem;
+        letter-spacing: 2px;
+        margin-bottom: 0.6rem;
+    }
+
+    &__texto {
+        font-style: italic;
+        margin-bottom: 0.8rem;
+        overflow-wrap: anywhere;
+    }
+
+    &__autor {
+        font-weight: 700;
+        color: @secondary-color;
+    }
+}
+
+// Selector de estrellas (radios en orden 5→1 + row-reverse para iluminar hacia la izquierda)
+.estrellas-input {
+    border: none;
+    margin-bottom: 1rem;
+
+    legend {
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+    }
+
+    &__grupo {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: flex-end;
+
+        input {
+            position: absolute;
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        label {
+            display: inline;
+            margin: 0;
+            font-size: 2rem;
+            line-height: 1;
+            color: darken(@accent-color, 10%);
+            cursor: pointer;
+            transition: color 0.15s;
+        }
+
+        label:hover,
+        label:hover ~ label,
+        input:checked ~ label {
+            color: @primary-color;
+        }
+
+        input:focus-visible + label {
+            outline: 2px solid @secondary-color;
+            border-radius: 4px;
+        }
+    }
+}
+
+@media (max-width: 968px) {
+    .testimonios__layout,
+    .preguntas__layout { grid-template-columns: 1fr; }
+    .feedback-card { position: static; }
+}
+
+@media (max-width: 600px) {
+    .testimonios__lista { grid-template-columns: 1fr; }
+}

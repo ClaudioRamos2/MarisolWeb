@@ -24,7 +24,7 @@ const globalData = {
         },
         {
             "enlace": "preguntas.html",
-            "nombre": "Preguntas Frecuentes",
+            "nombre": "Foro de Preguntas",
         },
         {
             "enlace": "nosotros.html",

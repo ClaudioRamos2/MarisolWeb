@@ -45,7 +45,7 @@ export async function guardarTestimonio({ nombre, mensaje, calificacion }) {
     nombre,
     mensaje,
     calificacion,
-    aprobado: false,
+    aprobado: true, 
     creadoEn: serverTimestamp(),
   });
 }
@@ -55,6 +55,45 @@ export async function obtenerTestimonios() {
     collection(db, "testimonios"),
     where("aprobado", "==", true),
     limit(12)
+  );
+  const snap = await getDocs(q);
+  return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+}
+
+export async function guardarPregunta({ nombre, pregunta }) {
+  await addDoc(collection(db, "preguntas"), {
+    nombre,
+    pregunta,
+    aprobado: true, 
+    creadoEn: serverTimestamp(),
+  });
+}
+
+export async function obtenerPreguntas() {
+  const q = query(
+    collection(db, "preguntas"),
+    where("aprobado", "==", true),
+    limit(30)
+  );
+  const snap = await getDocs(q);
+  return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+}
+
+export async function guardarRespuesta({ preguntaId, nombre, texto }) {
+  await addDoc(collection(db, "respuestas"), {
+    preguntaId,
+    nombre,
+    texto,
+    aprobado: true,
+    creadoEn: serverTimestamp(),
+  });
+}
+
+export async function obtenerRespuestas() {
+  const q = query(
+    collection(db, "respuestas"),
+    where("aprobado", "==", true),
+    limit(300)
   );
   const snap = await getDocs(q);
   return snap.docs.map((d) => ({ id: d.id, ...d.data() }));

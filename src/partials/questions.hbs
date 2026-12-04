@@ -1,0 +1,33 @@
+<section id="preguntas" class="preguntas">
+    <div class="container">
+        <div class="preguntas__encabezado">
+            <h2 class="section-title">{{preguntas_titulo}}</h2>
+            <p class="section-subtitle">{{preguntas_subtitulo}}</p>
+        </div>
+
+        <div class="preguntas__layout">
+            <div class="preguntas__lista-wrap">
+                <h3 class="preguntas__sub">{{preguntas_lista_titulo}}</h3>
+                <div id="preguntas-lista" class="preguntas__lista"></div>
+                <p id="preguntas-estado" class="feedback__estado">{{preguntas_cargando}}</p>
+            </div>
+
+            <aside class="feedback-card">
+                <h3>{{preguntas_form_titulo}}</h3>
+                <form id="form-pregunta" novalidate>
+                    <label>
+                        {{preguntas_nombre_label}}
+                        <input type="text" id="p-nombre" maxlength="60" placeholder="{{preguntas_nombre_placeholder}}" required>
+                    </label>
+                    <label>
+                        {{preguntas_texto_label}}
+                        <textarea id="p-texto" rows="4" maxlength="300" placeholder="{{preguntas_texto_placeholder}}" required></textarea>
+                    </label>
+
+                    <button type="submit" id="p-enviar" class="btn">{{preguntas_enviar_txt}}</button>
+                    <p id="p-mensaje-form" class="feedback__msg" hidden></p>
+                </form>
+            </aside>
+        </div>
+    </div>
+</section>

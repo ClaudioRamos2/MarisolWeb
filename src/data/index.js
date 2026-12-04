@@ -7,6 +7,8 @@ import indexPageData from './pages/indexPage.js';
 import nosotrosPageData from './pages/nosotrosPage.js';
 import serviciosPageData from './pages/serviciosPage.js';
 import blogPageData from './pages/blogPage.js';
+import testimoniosPageData from './pages/testimoniosPage.js';
+import preguntasPageData from './pages/preguntasPage.js';
 export const getData = (page) => {
     let contextData = {};
     switch (page) {
@@ -33,6 +35,12 @@ export const getData = (page) => {
             break;
         case '/blog.html':
             contextData = { ...blogPageData };
+            break;
+        case '/testimonios.html':
+            contextData = { ...testimoniosPageData };
+            break;
+        case '/preguntas.html':
+            contextData = { ...preguntasPageData };
             break;
         default:
             contextData = { ...contextData };
