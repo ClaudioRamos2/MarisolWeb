@@ -1,0 +1,69 @@
+<section id="blog" class="blog">
+    <div class="container">
+        <div class="blog__encabezado">
+            <h2 class="section-title">{{blog_titulo}}</h2>
+            <p class="section-subtitle">{{blog_subtitulo}}</p>
+        </div>
+
+        <div class="blog__grid">
+            {{#each blog_articulos}}
+            <article class="blog-card">
+                <div class="blog-card__media">
+                    <img src="{{articulo_imagen}}" alt="{{articulo_titulo}}" class="blog-card__img">
+                    <span class="blog-card__tag">{{articulo_categoria}}</span>
+                </div>
+                <div class="blog-card__body">
+                    <span class="blog-card__date">📅 {{articulo_fecha}}</span>
+                    <h3 class="blog-card__title">{{articulo_titulo}}</h3>
+                    <p class="blog-card__excerpt">{{articulo_resumen}}</p>
+                    <button
+                        type="button"
+                        class="blog-card__btn"
+                        data-titulo="{{articulo_titulo}}"
+                        data-categoria="{{articulo_categoria}}"
+                        data-fecha="{{articulo_fecha}}"
+                        data-imagen="{{articulo_imagen}}"
+                        data-contenido="{{articulo_contenido}}"
+                        onclick="abrirArticulo(this)">
+                        Leer artículo
+                    </button>
+                </div>
+            </article>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<dialog id="visor-blog" class="blog-modal" onclick="cerrarArticulo(event)">
+    <div class="blog-modal__contenido">
+        <button type="button" class="blog-modal__cerrar" onclick="document.getElementById('visor-blog').close()">✕</button>
+        <img id="blog-modal-img" src="" alt="" class="blog-modal__img">
+        <div class="blog-modal__body">
+            <div class="blog-modal__meta">
+                <span id="blog-modal-cat" class="blog-modal__tag"></span>
+                <span id="blog-modal-fecha" class="blog-modal__date"></span>
+            </div>
+            <h3 id="blog-modal-titulo" class="blog-modal__titulo"></h3>
+            <p id="blog-modal-texto" class="blog-modal__texto"></p>
+        </div>
+    </div>
+</dialog>
+
+<script>
+    function abrirArticulo(btn) {
+        const modal = document.getElementById('visor-blog');
+        document.getElementById('blog-modal-img').src = btn.dataset.imagen;
+        document.getElementById('blog-modal-img').alt = btn.dataset.titulo;
+        document.getElementById('blog-modal-cat').textContent = btn.dataset.categoria;
+        document.getElementById('blog-modal-fecha').textContent = '📅 ' + btn.dataset.fecha;
+        document.getElementById('blog-modal-titulo').textContent = btn.dataset.titulo;
+        document.getElementById('blog-modal-texto').textContent = btn.dataset.contenido;
+        modal.showModal();
+    }
+
+    function cerrarArticulo(e) {
+        if (e.target.id === 'visor-blog') {
+            e.target.close();
+        }
+    }
+</script>
