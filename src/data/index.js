@@ -6,7 +6,7 @@ import galeriaPageData from './pages/galeriaPage.js';
 import indexPageData from './pages/indexPage.js';
 import nosotrosPageData from './pages/nosotrosPage.js';
 import serviciosPageData from './pages/serviciosPage.js';
-
+import blogPageData from './pages/blogPage.js';
 export const getData = (page) => {
     let contextData = {};
     switch (page) {
@@ -30,6 +30,9 @@ export const getData = (page) => {
             break;
         case '/galeria.html':
             contextData = { ...galeriaPageData };
+            break;
+        case '/blog.html':
+            contextData = { ...blogPageData };
             break;
         default:
             contextData = { ...contextData };
