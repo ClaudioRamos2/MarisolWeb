@@ -1,17 +1,17 @@
 <section id="galeria" class="galeria">
     <div class="container">
         <div class="galeria__encabezado">
-            <h2 class="section-title">{{galeria.titulo}}</h2>
-            <p class="section-subtitle">{{galeria.subtitulo}}</p>
+            <h2 class="section-title">{{galeria_titulo}}</h2>
+            <p class="section-subtitle">{{galeria_subtitulo}}</p>
         </div>
 
         <div class="galeria__grid">
-            {{#each galeria.fotos}}
-            <div class="galeria-item" onclick="abrirFoto('{{imagen}}', '{{titulo}}')">
-                <img src="{{imagen}}" alt="{{titulo}}" class="galeria-item__img">
+            {{#each galeria_fotos}}
+            <div class="galeria-item" onclick="abrirFoto('{{foto_imagen}}', '{{foto_titulo}}')">
+                <img src="{{foto_imagen}}" alt="{{foto_titulo}}" class="galeria-item__img">
                 <div class="galeria-item__overlay">
-                    <span class="galeria-item__tag">{{categoria}}</span>
-                    <p class="galeria-item__title">{{titulo}}</p>
+                    <span class="galeria-item__tag">{{foto_categoria}}</span>
+                    <p class="galeria-item__title">{{foto_titulo}}</p>
                 </div>
             </div>
             {{/each}}
