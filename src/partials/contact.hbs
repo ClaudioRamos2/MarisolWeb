@@ -1,32 +1,32 @@
 <section id="contacto" class="contact-section">
     <div class="container">
-        <h2 class="section-title">{{contact.titulo}}</h2>
-        <p class="section-subtitle">{{contact.subtitulo}}</p>
+        <h2 class="section-title">{{contact_titulo}}</h2>
+        <p class="section-subtitle">{{contact_subtitulo}}</p>
 
         <div class="contact-wrapper">
             <div class="contact-info">
-                <h3 class="contact-info-title">{{contact.tituloEncargados}}</h3>
-                {{#each contact.encargados}}
+                <h3 class="contact-info-title">{{contact_titulo_encargados}}</h3>
+                {{#each contact_encargados}}
                 <div class="info-item">
-                    <div class="info-icon">{{icono}}</div>
+                    <div class="info-icon">{{encargado_icono}}</div>
                     <div class="info-content">
-                        <h4>{{nombre}}</h4>
-                        <p><strong>{{cargo}}</strong></p>
-                        <p>{{telefono}}</p>
-                        <p>{{detalle}}</p>
+                        <h4>{{encargado_nombre}}</h4>
+                        <p><strong>{{encargado_cargo}}</strong></p>
+                        <p>{{encargado_telefono}}</p>
+                        <p>{{encargado_detalle}}</p>
                     </div>
                 </div>
                 {{/each}}
             </div>
 
             <div class="contact-info">
-                <h3 class="contact-info-title">{{contact.tituloTienda}}</h3>
-                {{#each contact.datosTienda}}
+                <h3 class="contact-info-title">{{contact_titulo_tienda}}</h3>
+                {{#each contact_datos_tienda}}
                 <div class="info-item">
-                    <div class="info-icon">{{icono}}</div>
+                    <div class="info-icon">{{tienda_icono}}</div>
                     <div class="info-content">
-                        <h4>{{titulo}}</h4>
-                        {{#each lineas}}
+                        <h4>{{tienda_titulo}}</h4>
+                        {{#each tienda_lineas}}
                         <p>{{this}}</p>
                         {{/each}}
                     </div>
