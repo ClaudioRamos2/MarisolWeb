@@ -46,6 +46,7 @@
 }
 
 .servicio-imagen {
+    position: relative;
     height: 180px;
     background-color: @text-light;
     border-bottom: 1px solid @accent-color;
@@ -59,6 +60,20 @@
         display: block;
         transition: transform 0.5s ease;
     }
+}
+
+.servicio-categoria {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: @text-dark;
+    background-color: @primary-color;
+    border-radius: 20px;
+    pointer-events: none;
+    z-index: 1;
 }
 
 .servicio-card:hover .servicio-imagen img {
