@@ -104,7 +104,12 @@ const serviciosPageData = {
             "descripcion": "Pasa por la papelería y recoge tu trabajo listo."
         }
     ],
-    
+
+    "cta_titulo": "¿Listo para tu pedido?",
+    "cta_descripcion": "Escríbenos y te ayudamos con lo que necesites.",
+    "cta_enlace": "contactos.html",
+    "cta_texto_boton": "Contáctanos",
+
     "nota_precio": "Los precios varían según el trabajo, ya que no todos los trabajos son iguales. Escríbenos y te damos el precio exacto de lo que necesitas."
 };
 
