@@ -7,6 +7,7 @@
             {{#each servicios}}
             <article class="servicio-card">
                 <div class="servicio-imagen">
+                    <span class="servicio-categoria">{{categoria}}</span>
                     <img src="{{imagen}}" alt="{{nombre}}">
                 </div>
                 <div class="servicio-body">
@@ -22,7 +23,7 @@
         <p class="servicios-nota">{{nota_precio}}</p>
     </div>
 
-        <div class="lightbox" id="lightbox">
+    <div class="lightbox" id="lightbox">
         <button class="lightbox-cerrar" id="lightboxCerrar">&times;</button>
         <img class="lightbox-img" id="lightboxImg" src="" alt="">
     </div>

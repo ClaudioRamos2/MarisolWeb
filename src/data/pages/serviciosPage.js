@@ -6,6 +6,7 @@ const serviciosPageData = {
             "nombre": "Manualidades",
             "descripcion": "Elaboramos manualidades para tareas, proyectos escolares y decoración.",
             "imagen": "/manualidades.jpg",
+            "categoria": "Escolar",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -14,6 +15,7 @@ const serviciosPageData = {
             "nombre": "Impresiones",
             "descripcion": "Impresiones a color o blanco y negro, en tamaño pequeño o grande.",
             "imagen": "/impresiones.jpg",
+            "categoria": "Impresión",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -22,6 +24,7 @@ const serviciosPageData = {
             "nombre": "Copias",
             "descripcion": "Fotocopias rápidas de documentos, libros, guías y apuntes.",
             "imagen": "/copias.png",
+            "categoria": "Impresión",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -30,6 +33,7 @@ const serviciosPageData = {
             "nombre": "Forrado",
             "descripcion": "Forrado de cuadernos y libros con papel o plástico para que duren más.",
             "imagen": "/forrado.jpg",
+            "categoria": "Escolar",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -38,6 +42,7 @@ const serviciosPageData = {
             "nombre": "Laminado",
             "descripcion": "Laminado de documentos, carnets, diplomas y láminas para protegerlos.",
             "imagen": "/laminado.jpg",
+            "categoria": "Oficina",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -46,6 +51,7 @@ const serviciosPageData = {
             "nombre": "Trabajos secretariales",
             "descripcion": "Digitación, redacción y formato de documentos, cartas e informes.",
             "imagen": "/trabajos_secretariales.jpg",
+            "categoria": "Oficina",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -54,6 +60,7 @@ const serviciosPageData = {
             "nombre": "Maquetas",
             "descripcion": "Construimos maquetas para exposiciones y proyectos de clase.",
             "imagen": "/maquetas.jpg",
+            "categoria": "Escolar",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -62,6 +69,7 @@ const serviciosPageData = {
             "nombre": "Trifolios",
             "descripcion": "Diseño e impresión de trifolios para exposiciones, negocios y eventos.",
             "imagen": "/trifolios.png",
+            "categoria": "Impresión",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
@@ -70,6 +78,7 @@ const serviciosPageData = {
             "nombre": "CV",
             "descripcion": "Elaboramos tu currículum con un formato limpio y profesional.",
             "imagen": "/cv.png",
+            "categoria": "Oficina",
             "precio": "Precio según el trabajo",
             "enlace": "contactos.html",
             "texto_boton": "Saber más"
