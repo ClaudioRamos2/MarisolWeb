@@ -45,26 +45,24 @@
     }
 }
 
-.servicio-imagen img {
-    transition: transform 0.5s ease;
-}
-
-.servicio-card:hover .servicio-imagen img {
-    transform: scale(1.08);
-}
-
 .servicio-imagen {
     height: 180px;
     background-color: @text-light;
     border-bottom: 1px solid @accent-color;
     overflow: hidden;
+    cursor: zoom-in;
 
     img {
         width: 100%;
         height: 100%;
         object-fit: cover;
         display: block;
+        transition: transform 0.5s ease;
     }
+}
+
+.servicio-card:hover .servicio-imagen img {
+    transform: scale(1.08);
 }
 
 .servicio-body {
@@ -121,10 +119,6 @@
     background-color: @bg-light;
     border-left: 4px solid @primary-color;
     border-radius: 6px;
-}
-
-.servicio-imagen {
-    cursor: zoom-in;
 }
 
 .lightbox {
