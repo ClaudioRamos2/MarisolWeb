@@ -122,3 +122,48 @@
     border-left: 4px solid @primary-color;
     border-radius: 6px;
 }
+
+.servicio-imagen {
+    cursor: zoom-in;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.85);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 2000;
+
+    &.activo {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+.lightbox-img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 12px;
+    box-shadow: @shadow-lg;
+    background-color: @text-light;
+}
+
+.lightbox-cerrar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2.5rem;
+    color: @text-light;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        color: @primary-color;
+    }
+}
