@@ -84,6 +84,27 @@ const serviciosPageData = {
             "texto_boton": "Saber más"
         }
     ],
+
+        "pasos_titulo": "Cómo pedir tu trabajo",
+    "pasos_subtitulo": "Solo sigue estos 3 pasos y listo.",
+    "pasos": [
+        {
+            "numero": "1",
+            "titulo": "Escríbenos",
+            "descripcion": "Cuéntanos qué necesitas y envíanos los detalles de tu trabajo."
+        },
+        {
+            "numero": "2",
+            "titulo": "Cotizamos",
+            "descripcion": "Te damos el precio exacto y el tiempo de entrega según tu trabajo."
+        },
+        {
+            "numero": "3",
+            "titulo": "Recoge tu pedido",
+            "descripcion": "Pasa por la papelería y recoge tu trabajo listo."
+        }
+    ],
+    
     "nota_precio": "Los precios varían según el trabajo, ya que no todos los trabajos son iguales. Escríbenos y te damos el precio exacto de lo que necesitas."
 };
 

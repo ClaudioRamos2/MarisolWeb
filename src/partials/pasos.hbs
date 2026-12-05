@@ -1,0 +1,16 @@
+<section class="pasos">
+    <div class="container">
+        <h2 class="pasos-title">{{pasos_titulo}}</h2>
+        <p class="pasos-subtitle">{{pasos_subtitulo}}</p>
+
+        <div class="pasos-grid">
+            {{#each pasos}}
+            <article class="paso-card">
+                <div class="paso-numero">{{numero}}</div>
+                <h3 class="paso-titulo">{{titulo}}</h3>
+                <p class="paso-descripcion">{{descripcion}}</p>
+            </article>
+            {{/each}}
+        </div>
+    </div>
+</section>
